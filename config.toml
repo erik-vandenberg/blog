@@ -1,0 +1,7 @@
+baseURL = "https://erik-vandenberg.github.io/blog/"
+languageCode = "en-us"
+title = "Erik's Notes"
+theme = "PaperMod"
+[params]
+  author = "Erik van den Berg"
+  description = "Infrastructure, homelab, and random tech notes"
